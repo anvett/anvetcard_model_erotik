@@ -1,0 +1,237 @@
+{
+  "profile": {
+    "name": "Erotik Sex Shop",
+    "title": "Sin Tabú, ni mitos",
+    "description": "Explora tu lado más sensual con la tienda más grande del país. ¡Más de 2000 productos para tu placer!",
+    "image": "/assets/images/profile/erotik.jpg",
+    "phone": "+593963173403",
+    "website": ""
+  },
+  "contact": [
+    {
+      "type": "phone",
+      "icon": "/assets/icons/call.png",
+      "text": "Llamar",
+      "action": "tel:+593963173403"
+    },
+    {
+      "type": "email",
+      "icon": "/assets/icons/email.png",
+      "text": "Email",
+      "action": "mailto:erotikibarra@gmail.com"
+    },
+    {
+      "type": "whatsapp",
+      "icon": "/assets/icons/whatsapp.png",
+      "text": "WhatsApp",
+      "action": "https://wa.me/593963173403?text=Hola,%20estoy%20interesad@%20en%20sus%20productos%20Erotik"
+    },
+    {
+      "type": "location",
+      "icon": "/assets/icons/location.png",
+      "text": "Ubicación",
+      "address": "Av. Atahualpa 17-107 y Av. Ricardo Sánchez Ibarra, Ecuador",
+      "hours": "Lunes a sábado, 11:00 a 20:00",
+      "googleMapsLink": "https://maps.google.com?q=Av.+Atahualpa+17-107,+Ibarra,+Ecuador"
+    }
+  ],
+  "socialLinks": [
+    {
+      "type": "facebook",
+      "icon": "facebook.png",
+      "url": "https://www.facebook.com/share/1AfiBKwFVU/?mibextid=wwXIfr",
+      "text": "Facebook"
+    },
+    {
+      "type": "instagram",
+      "icon": "instagram.png",
+      "url": "https://www.instagram.com/erotiksexshopibarra",
+      "text": "Instagram"
+    },
+    {
+      "type": "tiktok",
+      "icon": "tiktok.png",
+      "url": "https://www.tiktok.com/@erotik_ibarra",
+      "text": "TikTok"
+    }
+  ],
+  "products": [
+    {
+      "title": "Lencería Erótica",
+      "type": "image",
+      "image": "/assets/images/services/lenceria.jpg",
+      "description": [
+        "Modelos seductores para todo tipo de cuerpos",
+        "Textiles suaves, encajes y transparencias",
+        "Desde conjuntos atrevidos hasta bodys elegantes",
+        "Tallas estándar y plus size disponibles",
+        "Diseños pensados para despertar pasiones",
+        "Un regalo perfecto para cualquier ocasión"
+      ],
+      "highlight": "Viste tu deseo con nuestra lencería sensual"
+    },
+    {
+      "title": "Juguetes Eróticos",
+      "type": "image",
+      "image": "/assets/images/services/juguetes.jpg",
+      "description": [
+        "Vibradores, succionadores y plugs de todos los tamaños",
+        "Juguetes para parejas, hombres y mujeres",
+        "Tecnología recargable y silenciosa",
+        "Explora tus zonas erógenas con seguridad",
+        "Alta calidad y materiales certificados",
+        "¡Más de 2000 opciones para disfrutar!"
+      ],
+      "highlight": "Explora el placer sin tabúes"
+    },
+    {
+      "title": "Cosmética Íntima",
+      "type": "image",
+      "image": "/assets/images/services/cosmetica.jpg",
+      "description": [
+        "Lubricantes con sabor, efecto calor o frío",
+        "Retardantes, potenciadores y estimulantes",
+        "Aptos para uso oral o vaginal",
+        "Variedad de aromas y texturas",
+        "Envases discretos y elegantes",
+        "Cosmética para jugar, sentir y explorar"
+      ],
+      "highlight": "Dale un toque extra a tus encuentros"
+    },
+    {
+      "title": "Bondage y BDSM",
+      "type": "image",
+      "image": "/assets/images/services/bondage.jpg",
+      "description": [
+        "Arneses, látigos, esposas y más",
+        "Iniciación suave o prácticas avanzadas",
+        "Seguridad, comodidad y excitación garantizadas",
+        "Combínalo con nuestros kits temáticos",
+        "Accesorios con estilo y funcionalidad",
+        "Despierta tu lado dominante o sumiso"
+      ],
+      "highlight": "Atrévete a dominar o ser dominado"
+    },
+    {
+      "title": "Masturbadores y Bombas",
+      "type": "image",
+      "image": "/assets/images/services/masturbadores.jpg",
+      "description": [
+        "Para él, para ella, para ambos",
+        "Diseños realistas y texturas intensas",
+        "Bombas de succión para mayor sensibilidad",
+        "Reutilizables y fáciles de limpiar",
+        "Opciones con vibración y calor",
+        "Tu momento íntimo, mejorado"
+      ],
+      "highlight": "Placer personalizado en la palma de tu mano"
+    }
+  ],
+  "education": [
+    {
+      "title": "Franquicia Nacional",
+      "date": "Sucursal N.º14",
+      "details": [
+        "Respaldo de la cadena líder en productos eróticos en Ecuador",
+        "Confianza construida por años de experiencia",
+        "Más de 2000 artículos disponibles en tienda",
+        "Atención personalizada con respaldo profesional",
+        "Presencia en múltiples ciudades del país",
+        "Productos seleccionados por expertos"
+      ]
+    },
+    {
+      "title": "Explora Sin Tabúes",
+      "date": "Asesoría sin prejuicios",
+      "details": [
+        "Ambiente de confianza y privacidad",
+        "Equipo capacitado para responder todas tus dudas",
+        "Recomendaciones según gustos y nivel de experiencia",
+        "Apoyo educativo para el autodescubrimiento",
+        "Espacio inclusivo para todas las orientaciones",
+        "¡Nada de mitos, solo información y placer!"
+      ]
+    },
+    {
+      "title": "Envíos Discretos",
+      "date": "Confianza a domicilio",
+      "details": [
+        "Empaque neutro, sin logos ni marcas visibles",
+        "Tus datos e identidad protegidos",
+        "Entrega rápida y segura a cualquier parte del país",
+        "Distintos métodos de pago disponibles",
+        "Seguimiento de envío hasta la puerta de tu casa",
+        "Perfecto para regalar o sorprender en pareja"
+      ]
+    },
+    {
+      "title": "Calidad Garantizada",
+      "date": "Productos verificados",
+      "details": [
+        "Materiales hipoalergénicos y de alta durabilidad",
+        "Importación directa de marcas reconocidas",
+        "Tecnología moderna en juguetes y cosmética",
+        "Garantía en artículos seleccionados",
+        "Revisión y asesoría antes de la compra",
+        "Muestras y testers disponibles en tienda"
+      ]
+    },
+    {
+      "title": "Precios Accesibles",
+      "date": "Variedad para todos los bolsillos",
+      "details": [
+        "Desde productos básicos hasta premium",
+        "Promociones y descuentos semanales",
+        "Kits y combos armados por expertos",
+        "Comparativa de opciones según presupuesto",
+        "Aceptamos pagos electrónicos y transferencias",
+        "¡Siempre algo nuevo por descubrir!"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "image": "/assets/images/slides/slide1.jpg",
+      "title": "Explora tu sensualidad"
+    },
+    {
+      "image": "/assets/images/slides/slide2.jpg",
+      "title": "Más de 2000 productos"
+    },
+    {
+      "image": "/assets/images/slides/slide3.jpg",
+      "title": "Lencería para todos los gustos"
+    },
+    {
+      "image": "/assets/images/slides/slide4.jpg",
+      "title": "Juguetes de última tecnología"
+    },
+    {
+      "image": "/assets/images/slides/slide5.jpg",
+      "title": "Tu tienda erótica favorita en Ibarra"
+    }
+  ],
+  "testimonials": [
+    {
+      "image": "/assets/images/testimonials/test1.jpg",
+      "name": "Dani G.",
+      "title": "Cliente frecuente",
+      "message": "Siempre encuentro lo que necesito, atención 10/10 y total discreción. ¡Mi lugar favorito!",
+      "category": "Clientes"
+    },
+    {
+      "image": "/assets/images/testimonials/test2.jpg",
+      "name": "Lucía V.",
+      "title": "Primera vez",
+      "message": "Me asesoraron sin prejuicios y me sentí súper cómoda. Recomendadísimo.",
+      "category": "Clientes"
+    },
+    {
+      "image": "/assets/images/testimonials/test3.jpg",
+      "name": "Camilo R.",
+      "title": "Comprador online",
+      "message": "El envío fue rápido y llegó en empaque neutro. Excelente experiencia desde casa.",
+      "category": "Clientes"
+    }
+  ]
+}
